@@ -91,6 +91,10 @@ ESE y FACA tienen pruebas automáticas con casos de resultado conocido:
 
 Abre un *issue* con los datos que has introducido, lo que esperabas y lo que ha salido.
 
+## Autor
+
+Programas de Mateo ([@mlasol](https://github.com/mlasol)), desarrollados con ayuda de Claude.
+
 ## Licencia
 
 [MIT](LICENSE)
